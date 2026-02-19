@@ -9,5 +9,5 @@ app.use(express.json());
 app.use("/api", routes);
 app.use(errorMiddleware);
 
-app.listen(process.env.PORT, () =>
+app.listen(PORT, "0.0.0.0", () =>
    console.log(`Server running on port ${PORT}`))
